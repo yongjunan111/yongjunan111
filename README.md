@@ -10,7 +10,7 @@ AI Agent Engineer. I started coding to automate repetitive work. Now I build age
 
 🎼 [karajan](https://github.com/yongjunan111/karajan): Multi-agent harness (solo, 2026.03 to now). Splits development work across AI agents as CTO, team leads and members, and accepts a result only when it passes verification. 3 real-model runs accepted. Both single-team runs passed 17/17 external tests. In a two-team run both leads recorded validation they had not run as passed, and the CTO did not accept.
 
-🎯 [bidcompass](https://github.com/yongjunan111/bidcompass): Price-score calculator for Korean public construction bids (solo, 2026.02 to now). In a family company's bid records, 143 of 220 bids (65%) fell below the minimum bid rate, so it recommends amounts that stay above it. Collected and aggregated 32.3M bid results. On 477 past notices, 403 (84.5%) came within 1 point of the actual score. 210 tests.
+🎯 [bidcompass](https://github.com/yongjunan111/bidcompass-demo): Price-score calculator for Korean public construction bids (solo, 2026.02 to now). In a family company's bid records, 143 of 220 bids (65%) fell below the minimum bid rate, so it recommends amounts that stay above it. Collected and aggregated 32.3M bid results. On 477 past notices, 403 (84.5%) came within 1 point of the actual score. 210 tests.
 
 🤝 [4brain-welfare](https://github.com/yongjunan111/4brain-welfare): Welfare policy search for Seoul youth (3-person team, 2025.12 to 2026.03). I did backend and infra: auth, recommendation API, data ETL, Docker. Integrated the BGE reranker (PR #22), connected the team's hybrid search over MCP (PR #28), added retriever caching (PR #59). Search time 10.9s to 1.3s. Reranker comparison moved Hit@5 from 64.8% to 84.3%. Wrote 28 of 68 PRs, reviewed 36.
 
