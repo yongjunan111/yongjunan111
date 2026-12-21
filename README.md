@@ -1,8 +1,8 @@
 # Hi, I'm Junyong 👋
 
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@dydwns123123/posts)
-[![Resume](https://img.shields.io/badge/Resume-000000?style=flat-square&logo=notion&logoColor=white)](https://canyon-advantage-3a8.notion.site/42788193180e81359300f9eff6c6b5c1)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1CMZ7ySnHVnFOHqz0QtCVrGVMsh2Z4MzP/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-000000?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13MHWSIlJrWt6WH0JgJUuE80x-g109xJd/view?usp=drivesdk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1vP5EaHSUkehRHI629TsvtAm2fuRQDp-9/view?usp=drivesdk)
 
 AI Agent Engineer. I started coding to automate repetitive work. Now I build agents and search that take over work people used to do by hand.
 
